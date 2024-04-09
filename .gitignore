@@ -1,2 +1,5 @@
 
 *.pyc
+EPANET_MSX_2/Release32/epanetmsx_org.lib
+EPANET_MSX_2/Release32/epanetmsx_org.dll
+EPANET_MSX_2/Release32/runepanetmsx_org.exe
